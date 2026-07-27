@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mother Dearest 🌸</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#ff9fc5">
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<!-- =========================
+🌸 OPENING SCREEN
+========================= -->
+
+
+<section id="opening" class="screen active">
+
+
+<div class="hero">
+
+
+<h1>
+🌸 Mother Dearest 🌸
+</h1>
+
+
+<h2>
+For Inyaa Elijah ❤️
+</h2>
+
+
+<p>
+
+Some gifts are bought.
+
+<br><br>
+
+Some are wrapped.
+
+<br><br>
+
+This one was made,
+line by line,
+with every piece of my heart.
+
+</p>
+
+
+
+<button onclick="startApp()">
+
+💌 Open Your Gift
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+❤️ WELCOME SCREEN
+========================= -->
+
+
+<section id="welcome" class="screen">
+
+
+<div class="hero">
+
+
+<h2>
+Welcome Mum ❤️
+</h2>
+
+
+
+<p>
+
+This little app was made
+to remind you that
+you are loved every day.
+
+<br><br>
+
+Whenever life gets heavy,
+come back here.
+
+<br><br>
+
+I'll always leave
+little pieces of my heart
+waiting for you.
+
+</p>
+
+
+
+<button onclick="continueToHome()">
+
+Enter 🌸
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+🌸 HOME SCREEN
+========================= -->
+
+
+<section id="home" class="screen">
+
+
+
+<header class="homeHeader">
+
+
+<h1>
+🌸 Mother Dearest 🌸
+</h1>
+
+
+<p>
+Made with love by your Betsy ❤️
+</p>
+
+
+</header>
+
+
+
+
+<div class="quoteCard">
+
+
+<h3>
+💖 Little Reminder
+</h3>
+
+
+<p>
+
+You are loved more than words can explain.
+
+Thank you for every prayer,
+sacrifice and smile.
+
+</p>
+
+
+</div>
+
+
+
+
+
+<nav class="menu">
+
+
+<button onclick="openPage('hug')">
+
+💛 Little Hugs
+
+</button>
+
+
+
+<button onclick="openPage('prayer')">
+
+🙏 Prayer Corner
+
+</button>
+
+
+
+<button onclick="openPage('letter')">
+
+💌 From Betsy
+
+</button>
+
+
+
+<button onclick="openPage('funny')">
+
+😂 Betsy Moments
+
+</button>
+
+
+
+<button onclick="openPage('needhug')">
+
+🤗 Need A Hug?
+
+</button>
+
+
+
+<button onclick="openPage('blessing')">
+
+✨ Today's Blessing
+
+</button>
+
+
+
+<button onclick="openPage('night')">
+
+🌙 Goodnight
+
+</button>
+
+
+
+<button onclick="openPage('lastHug')">
+
+❤️ One Last Hug
+
+</button>
+
+
+
+</nav>
+
+
+
+</section>
+<!-- =========================
+💛 LITTLE HUGS
+========================= -->
+
+
+<section id="hug" class="screen">
+
+
+<h2>💛 Little Hugs</h2>
+
+
+<p id="hugText"></p>
+
+
+<button onclick="showMessage()">
+
+Give me another ❤️
+
+</button>
+
+
+<button onclick="goHome()">
+
+← Back Home
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+🙏 PRAYER CORNER
+========================= -->
+
+
+<section id="prayer" class="screen">
+
+
+<h2>🙏 Prayer Corner</h2>
+
+
+<p id="prayerText"></p>
+
+
+<button onclick="showPrayer()">
+
+Another Prayer 🙏
+
+</button>
+
+
+<button onclick="goHome()">
+
+← Back Home
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+💌 LETTER
+========================= -->
+
+
+<section id="letter" class="screen">
+
+
+<h2>💌 From Betsy</h2>
+
+
+<p id="letterText"></p>
+
+
+<button onclick="goHome()">
+
+← Back Home
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+😂 FUNNY MOMENTS
+========================= -->
+
+
+<section id="funny" class="screen">
+
+
+<h2>😂 Betsy Moments</h2>
+
+
+<p id="funnyText"></p>
+
+
+<button onclick="showFunny()">
+
+Another one 😂
+
+</button>
+
+
+<button onclick="goHome()">
+
+← Back Home
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+🤗 NEED A HUG
+========================= -->
+
+
+<section id="needhug" class="screen">
+
+
+<h2>🤗 Need A Hug?</h2>
+
+
+<p id="hugNeedText"></p>
+
+
+<button onclick="needAHug()">
+
+Wrap me in another hug 🤍
+
+</button>
+
+
+<button onclick="goHome()">
+
+← Back Home
+
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+✨ TODAY'S BLESSING
+========================= -->
+
+
+<section id="blessing" class="screen">
+
+
+<h2>✨ Today's Blessing</h2>
+
+
+<p id="blessingText"></p>
+
+
+<button onclick="todaysBlessing()">
+
+New Blessing ✨
+
+</button>
+
+
+<button onclick="goHome()">
+
+← Back Home
+
+</button>
+
+
+</section>
+<!-- =========================
+🌙 GOODNIGHT
+========================= -->
+
+
+<section id="night" class="screen">
+
+
+<h2>🌙 Goodnight</h2>
+
+
+<p id="nightText"></p>
+
+
+<button onclick="goodnight()">
+
+Another Goodnight 🌙
+
+</button>
+
+
+<button onclick="goHome()">
+
+← Back Home
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+<!-- =========================
+❤️ ONE LAST HUG
+========================= -->
+
+
+<section id="lastHug" class="screen">
+
+
+<h2>❤️ One Last Hug</h2>
+
+
+
+<p id="lastHugText">
+
+
+No matter how old I become...
+
+<br><br>
+
+I'll always be your Kamum ❤️
+
+
+<br><br>
+
+Thank you for every prayer.
+
+<br><br>
+
+Every sacrifice.
+
+<br><br>
+
+Every lesson.
+
+<br><br>
+
+Every laugh.
+
+<br><br>
+
+Every hug.
+
+
+<br><br>
+
+If I had to choose my mum again,
+
+<br><br>
+
+I would choose you.
+
+<br><br>
+
+Every single time.
+
+
+<br><br>
+
+Luku luku you forever ❤️
+
+
+<br><br>
+
+— Betsy
+
+
+</p>
+
+
+
+
+<button onclick="goHome()">
+
+🏠 Back Home
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+<script>
+
+if ("serviceWorker" in navigator){
+
+navigator.serviceWorker.register("service-worker.js");
+
+}
+
+</script>
+
+</body>
+
+
+</html>
