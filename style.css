@@ -7,7 +7,16 @@ FINAL APP DESIGN
 *{
     box-sizing:border-box;
 }
+html,
+body{
+    width:100%;
+    min-height:100%;
+    margin:0;
+}
 
+body{
+    overflow-x:hidden;
+}
 
 body{
 
@@ -583,31 +592,25 @@ transform:translateY(0);
 ===================================== */
 
 
-@media(max-width:500px){
-
+@media (max-width: 500px){
 
     body{
-
         padding:0;
-
+        width:100%;
+        min-height:100vh;
+        align-items:stretch;
     }
-
-
 
     .container{
-
-
+        width:100%;
+        max-width:none;
         min-height:100vh;
-
-
+        margin:0;
         border-radius:0;
-
-
+        padding:28px 20px;
     }
 
-
 }
-
 
 
 
